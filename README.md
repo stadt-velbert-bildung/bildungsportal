@@ -42,5 +42,5 @@ datenschutzrechtliche oder schulträgerseitige Freigabe dar.
 ## Verantwortlich
 
 Stadt Velbert  
-Medienentwicklungsplanung
-Koray Çoban  
+Koray Çoban (Medienentwicklungsplanung)
+
